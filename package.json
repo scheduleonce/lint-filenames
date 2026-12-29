@@ -1,6 +1,6 @@
 {
   "name": "lint-filenames",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "private": true,
   "description": "This github action validates if all files in a given folder match the given regex pattern.",
   "main": "lib/main.js",
@@ -32,8 +32,8 @@
   "author": "Sergio Batista <dev@se.rg.io>",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.11.1",
-    "@actions/github": "^6.0.0",
+    "@actions/core": "^2.0.3",
+    "@actions/github": "^8.0.1",
     "glob": "^14.0.6"
   },
   "devDependencies": {
