@@ -38,7 +38,7 @@ The number of files analyzed.
 to ensure all files match the pattern `/^.+\..+$/` in the `my-files` directory, use the following:
 
 ```yml
-uses: scheduleonce/lint-filenames@v1
+uses: scheduleonce/lint-filenames@v3
 name: Validating my-folder filenames
 with:
   path: './my-folder'
